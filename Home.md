@@ -3,6 +3,7 @@
 It dedicates to provide the special methods to resolve the fundamental function required by IT/Test automation, and in the meanwhile the project provides a high efficient way of using it’s all methods. 
 
 **1.1.1**
+
 1.Provide a way of managing all instances of CommandRequest.class (which presents powershell or  ssh or sql) though java annotation in one java class.
 
 2.Provide a way of managing all instances of E2EValidationRequest.class (which presents a user-defined end to end validation) though java annotation in one java class.
