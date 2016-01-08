@@ -19,8 +19,11 @@ It dedicates to provide the special methods to resolve the fundamental function 
 7.Provide Clients (all that class are in package “clients”) for supporting all types’ instances and also can be single instated to handle your own requirement.
 
 8.Provide Utilites (all that class are in package “utilites”) which can support below:
+
 •SSLTunnel.class: handle SSL Tunnel.
+
 •RealServerInspector.class: query information of Linux/Windows system.
+
 •Jssecacerts.class: get cert from any host and add in java cert library.
 
 9.Pack source of package “examples” (where introduces how to use above classes) and a Java doc in the vautotest-1.0.0.jar.
