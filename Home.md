@@ -4,15 +4,15 @@ It dedicates to provide the special methods to resolve the fundamental function 
 
 **1.1.1**
 
-1.Provide a way of managing all instances of CommandRequest.class (which presents powershell or  ssh or sql) though java annotation in one java class.
+1.Provide a way of managing all instances of CommandRequest.class (which presents powershell or  ssh or sql) through java annotation in one java class.
 
-2.Provide a way of managing all instances of E2EValidationRequest.class (which presents a user-defined end to end validation) though java annotation in one java class.
+2.Provide a way of managing all instances of E2EValidationRequest.class (which presents a user-defined end to end validation) through java annotation in one java class.
 
-3.Provide a way of managing all instances of EmailRequest.class (powershell, ssh, sql) though java annotation in one java class.
+3.Provide a way of managing all instances of EmailRequest.class (powershell, ssh, sql) through java annotation in one java class.
 
-4.Provide a way of managing all instances of RestfRequest.class (which presents a restful-webserivce request) though java annotation in one java class.
+4.Provide a way of managing all instances of RestfRequest.class (which presents a restful-webserivce request) through java annotation in one java class.
 
-5.Provide a way of managing all instances of ScenarioRequest.class (which presents a user-defined scenario) though java annotation in one java class.
+5.Provide a way of managing all instances of ScenarioRequest.class (which presents a user-defined scenario) through java annotation in one java class.
 
 6.Provide a RequestsFactory.class which method can initiate above all types’ instances in anywhere.
 
