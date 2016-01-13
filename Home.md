@@ -2,6 +2,11 @@
 
 It dedicates to provide the special methods to resolve the fundamental function required by IT/Test automation, and in the meanwhile the project provides a high efficient way of using it’s all methods. 
 
+**1.2.0**
+1.It is able to execute a Scenario with multiple ScenarioIO.
+
+2.Implemented WinRDAuto instead of WinAuto to provide way of accessing windows remote desktop and query information by .bat file your user-defined .bat file.
+
 **1.1.1**
 
 1.Provide a way of managing all instances of CommandRequest.class (which presents powershell or  ssh or sql) through java annotation in one java class.
